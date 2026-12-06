@@ -6,12 +6,12 @@ st.set_page_config(page_title="Sahulat Dashboard")
 st.title("🚀 Sahulat - Dashboard")
 st.write("Data Cleaning Project")
 
-# Data Load Karna
+
 customers = pd.read_csv("customers_clean.csv")
 bookings = pd.read_csv("bookings_clean.csv")
 payments = pd.read_csv("payments_clean.csv")
 
-# Upar 3 Dabbe - Total Numbers
+
 col1, col2, col3 = st.columns(3)
 col1.metric("Total Customers", len(customers))
 col2.metric("Total Bookings", len(bookings))
@@ -31,7 +31,7 @@ st.image("chart2_payments.png")
 st.subheader("3. Bookings Over Time")
 st.image("chart3_bookings_time.png")
 
-# Neeche Table
+
 st.divider()
 st.subheader("Clean Customers Data")
 st.dataframe(customers)
